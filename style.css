@@ -783,3 +783,34 @@ input {
     height: auto; /* Maintain aspect ratio */
 	margin: 1rem 0;
 }
+/*Project cards without screenshots*/
+.project .project-badge{
+	height: 15rem;
+	width: 15rem;
+	margin: 0 auto 0.25rem;
+	border-radius: 30px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: var(--color-dark);
+	color: var(--color-white);
+	font-size: 2rem;
+	font-weight: bold;
+	padding: 1rem;
+	text-align: center;
+}
+.project .project-desc{
+	font-size: 0.95rem;
+	color: var(--color-dark-variant);
+	margin: 0.5rem 1rem 0;
+	line-height: 140%;
+}
+.project .project-status{
+	display: inline-block;
+	margin: 1rem 0 0.5rem;
+	padding: 0.4rem 1rem;
+	border: 1px solid var(--color-dark-variant);
+	border-radius: 20px;
+	font-size: 0.9rem;
+	color: var(--color-dark-variant);
+}
